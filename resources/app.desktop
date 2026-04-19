@@ -1,0 +1,14 @@
+[Desktop Entry]
+Name=Cosmic Ext Applet Btrfs Scrub Status
+Comment=An applet for displaying the status of the last btrfs scrub
+Type=Application
+Icon=scanner-symbolic
+Exec=cosmic-ext-applet-btrfs-scrub-status %F
+Terminal=false
+StartupNotify=true
+Categories=COSMIC
+Keywords=COSMIC
+NoDisplay=true
+X-CosmicApplet=true
+X-CosmicHoverPopup=Auto
+MimeType=
